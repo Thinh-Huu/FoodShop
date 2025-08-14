@@ -1,0 +1,124 @@
+@using FoodShop.Models
+@model FoodShop.Models.Order
+
+@{
+    ViewData["Title"] = "Chi tiết Đơn hàng #" + Model.Id;
+}
+
+<div class="container-fluid">
+    <h1 class="mt-4">@ViewData["Title"]</h1>
+
+    <ol class="breadcrumb mb-4">
+        <li class="breadcrumb-item"><a asp-action="Index" asp-controller="Home">Trang chủ</a></li>
+        <li class="breadcrumb-item"><a asp-action="Index">Quản lý Đơn hàng</a></li>
+        <li class="breadcrumb-item active">@ViewData["Title"]</li>
+    </ol>
+
+    @if (TempData["Success"] != null)
+    {
+        <div class="alert alert-success" role="alert">
+            @TempData["Success"]
+        </div>
+    }
+    @if (TempData["Error"] != null)
+    {
+        <div class="alert alert-danger" role="alert">
+            @TempData["Error"]
+        </div>
+    }
+
+    <div class="row">
+        <div class="col-md-8">
+            <div class="card mb-4">
+                <div class="card-header">
+                    <i class="fas fa-receipt"></i> Chi tiết sản phẩm
+                </div>
+                <div class="card-body">
+                    <table class="table table-striped">
+                        <thead>
+                            <tr>
+                                <th>Sản phẩm</th>
+                                <th class="text-center">Số lượng</th>
+                                <th class="text-end">Đơn giá</th>
+                                <th class="text-end">Thành tiền</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            @foreach (var item in Model.OrderItems)
+                            {
+                                <tr>
+                                    <td>@item.Product.Name</td>
+                                    <td class="text-center">@item.Quantity</td>
+                                    <td class="text-end">@item.UnitPrice.ToString("N0")đ</td>
+                                    <td class="text-end">@((item.Quantity * item.UnitPrice).ToString("N0"))đ</td>
+                                </tr>
+                            }
+                        </tbody>
+                        <tfoot>
+                            <tr>
+                                <td colspan="3" class="text-end fw-bold">Tổng cộng</td>
+                                <td class="text-end fw-bold">@Model.TotalAmount.ToString("N0")đ</td>
+                            </tr>
+                        </tfoot>
+                    </table>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card mb-4">
+                <div class="card-header">
+                    <i class="fas fa-info-circle"></i> Thông tin đơn hàng
+                </div>
+                <div class="card-body">
+                    <p><strong>Khách hàng:</strong> @(Model.User.FirstName + " " + Model.User.LastName)</p>
+                    <p><strong>Ngày đặt:</strong> @Model.CreatedAt.ToString("dd/MM/yyyy HH:mm")</p>
+                    <p><strong>Địa chỉ giao hàng:</strong> @Model.ShippingAddress</p>
+                    <p><strong>Số điện thoại:</strong> @Model.CustomerPhone</p>
+                                        <p><strong>Trạng thái hiện tại:</strong> <span class="badge @GetStatusBadgeClass(Model.Status)">@Model.Status</span></p>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-header">
+                    <i class="fas fa-sync-alt"></i> Cập nhật trạng thái
+                </div>
+                <div class="card-body">
+                    <form asp-action="UpdateStatus" method="post">
+                        <input type="hidden" name="orderId" value="@Model.Id" />
+                        @Html.AntiForgeryToken()
+                        <div class="form-group">
+                            <label for="status">Trạng thái mới</label>
+                            <select name="status" class="form-select">
+                                @foreach (var statusValue in Enum.GetValues(typeof(OrderStatus)))
+                                {
+                                    <option value="@statusValue" selected="@(Model.Status == (OrderStatus)statusValue)">
+                                        @statusValue
+                                    </option>
+                                }
+                            </select>
+                        </div>
+                        <button type="submit" class="btn btn-primary mt-3 w-100">Cập nhật</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="mt-4">
+        <a asp-action="Index" class="btn btn-secondary"><i class="fas fa-arrow-left"></i> Quay lại danh sách</a>
+    </div>
+</div>
+
+@functions {
+    string GetStatusBadgeClass(FoodShop.Models.OrderStatus status)
+    {
+        return status switch
+        {
+            FoodShop.Models.OrderStatus.Pending => "bg-warning text-dark",
+            FoodShop.Models.OrderStatus.Processing => "bg-info text-dark",
+            FoodShop.Models.OrderStatus.Shipped => "bg-primary",
+            FoodShop.Models.OrderStatus.Delivered => "bg-success",
+            FoodShop.Models.OrderStatus.Cancelled => "bg-danger",
+            _ => "bg-secondary"
+        };
+    }
+}

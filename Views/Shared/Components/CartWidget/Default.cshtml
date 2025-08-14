@@ -1,0 +1,10 @@
+@model FoodShop.ViewModels.CartViewModel
+
+<div id="cart-widget-container">
+    <a class="nav-link text-dark" asp-controller="Cart" asp-action="Index">
+        <i class="fas fa-shopping-cart"></i>
+        <span class="badge badge-pill badge-danger" style="background-color: red; color: white; border-radius: 50%; padding: 0.25em 0.6em;">
+            @Model.Items.Sum(i => i.Quantity)
+        </span>
+    </a>
+</div>

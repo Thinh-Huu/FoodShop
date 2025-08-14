@@ -1,0 +1,48 @@
+@model FoodShop.Models.Product
+
+<div class="card product-card h-100">
+    @if (Model.DiscountPercentage > 0)
+    {
+        <div class="sale-badge">-@Model.DiscountPercentage.ToString("0")%</div>
+    }
+    <div class="product-image-container">
+        <a asp-controller="Product" asp-action="Detail" asp-route-id="@Model.Id">
+            <img src="@Model.ImageUrl" class="card-img-top product-image" alt="@Model.Name">
+        </a>
+        <div class="product-overlay">
+            <a asp-controller="Product" asp-action="Detail" asp-route-id="@Model.Id" class="btn btn-light btn-sm">
+                <i class="bi bi-eye"></i> Xem chi tiết
+            </a>
+        </div>
+    </div>
+    <div class="card-body d-flex flex-column">
+        <h5 class="card-title">
+            <a asp-controller="Product" asp-action="Detail" asp-route-id="@Model.Id" class="text-decoration-none text-dark">@Model.Name</a>
+        </h5>
+        @if(Model.Category != null)
+        {
+            <p class="card-text text-muted">
+                <i class="bi bi-tag"></i> @Model.Category.Name
+            </p>
+        }
+        <div class="price-wrap mt-auto">
+            @if (Model.DiscountPercentage > 0 && Model.OriginalPrice.HasValue)
+            {
+                <span class="price-new fs-5 text-danger fw-bold">@Model.Price.ToString("C0")</span>
+                <del class="price-old text-muted ms-2">@Model.OriginalPrice.Value.ToString("C0")</del>
+                                <span class="badge bg-danger ms-2">-@(Model.DiscountPercentage.ToString("0"))%</span>
+            }
+            else
+            {
+                <span class="price fs-5 text-primary fw-bold">@Model.Price.ToString("C0")</span>
+            }
+        </div>
+        <form asp-controller="Cart" asp-action="AddToCart" method="post" class="mt-auto pt-2">
+            <input type="hidden" name="productId" value="@Model.Id" />
+            <input type="hidden" name="quantity" value="1" />
+            <button type="submit" class="btn btn-primary w-100 add-to-cart-btn">
+                <i class="bi bi-cart-plus"></i> Thêm vào giỏ
+            </button>
+        </form>
+    </div>
+</div>

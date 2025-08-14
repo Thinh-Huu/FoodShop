@@ -1,0 +1,35 @@
+@model FoodShop.ViewModels.ProductListViewModel
+
+@if (Model.Products != null && Model.Products.Any())
+{
+    <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4 g-4">
+        @foreach (var product in Model.Products)
+        {
+            <div class="col">
+                <partial name="_ProductCard" model="product" />
+            </div>
+        }
+    </div>
+
+    <!-- Pagination -->
+    @if (Model.PaginationInfo.TotalPages > 1)
+    {
+        <nav aria-label="Page navigation" class="mt-4 d-flex justify-content-center">
+            <ul class="pagination">
+                @for (int i = 1; i <= Model.PaginationInfo.TotalPages; i++)
+                {
+                    <li class="page-item @(i == Model.PaginationInfo.CurrentPage ? "active" : "")">
+                        <a class="page-link" href="#" data-page="@i">@i</a>
+                    </li>
+                }
+            </ul>
+        </nav>
+    }
+}
+else
+{
+    <div class="text-center p-5">
+        <h4><i class="bi bi-search"></i> Không tìm thấy sản phẩm</h4>
+        <p class="text-muted">Vui lòng thử lại với từ khóa hoặc bộ lọc khác.</p>
+    </div>
+}

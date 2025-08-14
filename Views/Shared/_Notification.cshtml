@@ -1,0 +1,11 @@
+@if (TempData["Message"] != null)
+{
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="//cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/toastr.min.js"></script>
+    <script type="text/javascript">
+        toastr.options.timeOut = 5000; // 5 seconds
+        toastr.options.closeButton = true;
+        toastr.options.progressBar = true;
+        toastr.success("@TempData["Message"]");
+    </script>
+}

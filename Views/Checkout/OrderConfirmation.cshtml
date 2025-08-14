@@ -1,0 +1,57 @@
+@model FoodShop.Models.Order
+
+@{
+    ViewData["Title"] = "Đặt hàng thành công";
+}
+
+<div class="container my-5">
+    <div class="row justify-content-center">
+        <div class="col-lg-8" data-aos="zoom-in">
+            <div class="order-confirmation-card">
+                <div class="order-confirmation-header text-center">
+                    <div class="success-icon">
+                        <i class="bi bi-check-circle-fill"></i>
+                    </div>
+                    <h1>Đặt hàng thành công!</h1>
+                    <p class="lead text-muted">Cảm ơn bạn đã tin tưởng và mua sắm tại ModernShop.</p>
+                    <p>Mã đơn hàng của bạn là: <strong class="text-primary">@Model.OrderNumber</strong></p>
+                </div>
+
+                <div class="order-details">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <h5><strong>Giao đến</strong></h5>
+                            <p class="mb-1">@Model.CustomerName</p>
+                            <p class="mb-1">@Model.CustomerPhone</p>
+                            <p class="mb-1">@Model.ShippingAddress, @Model.ShippingCity</p>
+                        </div>
+                        <div class="col-md-6 text-md-end">
+                            <h5><strong>Tổng cộng</strong></h5>
+                            <p class="h3 text-primary fw-bold">@Model.TotalAmount.ToString("C0")</p>
+                            <p class="text-muted">Thanh toán khi nhận hàng</p>
+                        </div>
+                    </div>
+
+                    <hr class="my-4">
+
+                    <h5><strong>Chi tiết sản phẩm</strong></h5>
+                    <ul class="list-group list-group-flush">
+                        @foreach (var item in Model.OrderItems)
+                        {
+                            <li class="list-group-item d-flex justify-content-between align-items-center px-0">
+                                <span>@item.ProductName</span>
+                                <span class="text-muted">SL: @item.Quantity</span>
+                                <span>@item.TotalPrice.ToString("C0")</span>
+                            </li>
+                        }
+                    </ul>
+                </div>
+
+                <div class="order-confirmation-footer text-center">
+                    <a asp-controller="Home" asp-action="Index" class="btn btn-primary btn-lg">Tiếp tục mua sắm</a>
+                    <a asp-controller="Account" asp-action="Orders" class="btn btn-outline-secondary btn-lg">Xem lịch sử đơn hàng</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

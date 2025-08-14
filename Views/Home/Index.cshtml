@@ -1,0 +1,349 @@
+@model FoodShop.ViewModels.HomepageViewModel
+
+@{ 
+    ViewData["Title"] = "Trang chủ";
+}
+
+@* New layout will be built here *@
+<div class="container-fluid mt-4">
+    <!-- 1. Horizontal Category Bar -->
+    <div class="row mb-4">
+        <div class="col-12">
+            @if (Model.AllCategories != null && Model.AllCategories.Any())
+            {
+                <div class="swiper category-bar-slider">
+                    <div class="swiper-wrapper">
+                        @foreach (var category in Model.AllCategories)
+                        {
+                            <div class="swiper-slide" style="width: auto;">
+                                <a href="#" class="btn btn-outline-secondary category-filter-btn" data-category-id="@category.Id">@category.Name</a>
+                            </div>
+                        }
+                    </div>
+                    <div class="swiper-button-next"></div>
+                    <div class="swiper-button-prev"></div>
+                </div>
+            }
+        </div>
+    </div>
+
+    <!-- 2. Main Content Area -->
+    <div class="row">
+        <!-- Left Column (3/12) - Filters & Search -->
+        <div class="col-lg-3">
+            <div id="left-sidebar-container">
+                <!-- Search Bar -->
+                <div class="mb-4">
+                    <h5><i class="bi bi-search"></i> Tìm kiếm</h5>
+                    <div class="input-group">
+                        <input type="text" id="search-input" class="form-control" placeholder="Tên sản phẩm...">
+                        <button id="search-button" class="btn btn-outline-primary" type="button"><i class="bi bi-search"></i></button>
+                    </div>
+                </div>
+
+                <!-- Filters Section -->
+                <div id="filter-section">
+                    <h5><i class="bi bi-funnel"></i> Bộ lọc</h5>
+                    
+                    <!-- Sort Options -->
+                    <div class="mb-3">
+                        <label for="sort-select" class="form-label fw-bold">Sắp xếp theo:</label>
+                        <select id="sort-select" class="form-select">
+                            <option value="newest">Mới nhất</option>
+                            <option value="oldest">Cũ nhất</option>
+                            <option value="name-asc">Tên A-Z</option>
+                            <option value="name-desc">Tên Z-A</option>
+                            <option value="price-asc">Giá thấp đến cao</option>
+                            <option value="price-desc">Giá cao đến thấp</option>
+                            <option value="discount">Giảm giá nhiều nhất</option>
+                        </select>
+                    </div>
+
+                    <!-- Price Range Filter -->
+                    <div class="mb-3">
+                        <label class="form-label fw-bold">Khoảng giá:</label>
+                        <div class="row g-2">
+                            <div class="col-6">
+                                <input type="number" id="min-price" class="form-control" placeholder="Từ" min="0">
+                            </div>
+                            <div class="col-6">
+                                <input type="number" id="max-price" class="form-control" placeholder="Đến" min="0">
+                            </div>
+                        </div>
+                        <button id="apply-price-filter" class="btn btn-outline-primary btn-sm mt-2 w-100">Áp dụng</button>
+                    </div>
+
+                    <!-- Clear Filters -->
+                    <button id="clear-filters" class="btn btn-outline-secondary w-100">
+                        <i class="bi bi-arrow-clockwise"></i> Xóa bộ lọc
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Right Column (9/12) - Banners & Sliders -->
+        <div class="col-lg-9">
+            <div id="right-content-container">
+                <div id="product-list-container" class="row gx-4 gy-4"></div>
+
+                <div id="default-sliders-container">
+                    <!-- Banner Slider -->
+                    <div id="banner-slider" class="carousel slide mb-4" data-bs-ride="carousel">
+                    <div class="carousel-indicators">
+                        <button type="button" data-bs-target="#banner-slider" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                        <button type="button" data-bs-target="#banner-slider" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                        <button type="button" data-bs-target="#banner-slider" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                    </div>
+                    <div class="carousel-inner">
+                        <div class="carousel-item active" data-bs-interval="3000">
+                                                    <img src="/images/banners/banner1.webp" class="d-block w-100 rounded banner-img" alt="Banner 1">
+                        </div>
+                        <div class="carousel-item" data-bs-interval="3000">
+                                                    <img src="/images/banners/banner2.jpg" class="d-block w-100 rounded banner-img" alt="Banner 2">
+                        </div>
+                        <div class="carousel-item" data-bs-interval="3000">
+                            <img src="/images/banners/banner3.png" class="d-block w-100 rounded banner-img" alt="Banner 3">
+                        </div>
+                    </div>
+                    <button class="carousel-control-prev" type="button" data-bs-target="#banner-slider" data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Previous</span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#banner-slider" data-bs-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Next</span>
+                    </button>
+                </div>
+
+                <!-- Hot Discounts Slider -->
+                @if (Model.HotDiscountProducts != null && Model.HotDiscountProducts.Any())
+                {
+                    <div class="product-slider-container mt-5">
+                        <h3 class="slider-title">Giảm giá hot</h3>
+                        <partial name="_ProductSlider" model="Model.HotDiscountProducts" />
+                    </div>
+                }
+
+                <!-- Best Sellers Slider -->
+                @if (Model.BestSellerProducts != null && Model.BestSellerProducts.Any())
+                {
+                    <div class="product-slider-container mt-5">
+                        <h3 class="slider-title">Sản phẩm bán chạy</h3>
+                        <partial name="_ProductSlider" model="Model.BestSellerProducts" />
+                    </div>
+                }
+
+                <!-- Top Category Sliders -->
+                @if (Model.TopCategorySliders != null && Model.TopCategorySliders.Any())
+                {
+                    foreach (var categorySlider in Model.TopCategorySliders)
+                    {
+                        <div class="product-slider-container mt-5">
+                            <h3 class="slider-title">@categorySlider.CategoryName</h3>
+                            <partial name="_ProductSlider" model="categorySlider.Products" />
+                        </div>
+                    }
+                }
+
+
+                </div>
+
+                <!-- AJAX results will be loaded here -->
+                <div id="filtered-products-container" class="mt-4"></div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            // Initialize Category Bar Slider
+            new Swiper('.category-bar-slider', {
+                slidesPerView: 'auto',
+                spaceBetween: 10,
+                navigation: {
+                    nextEl: '.category-bar-slider .swiper-button-next',
+                    prevEl: '.category-bar-slider .swiper-button-prev',
+                },
+            });
+
+            const productSliders = document.querySelectorAll('.product-slider');
+            productSliders.forEach(slider => {
+                new Swiper(slider, {
+                    // Optional parameters
+                    loop: false, // Set to true if you want infinite loop
+                    spaceBetween: 20,
+                    // Responsive breakpoints
+                    breakpoints: {
+                        // when window width is >= 576px
+                        576: {
+                            slidesPerView: 2,
+                            spaceBetween: 20
+                        },
+                        // when window width is >= 768px
+                        768: {
+                            slidesPerView: 3,
+                            spaceBetween: 30
+                        },
+                        // when window width is >= 992px
+                        992: {
+                            slidesPerView: 4,
+                            spaceBetween: 30
+                        }
+                    },
+
+                    // Navigation arrows
+                    navigation: {
+                        nextEl: slider.querySelector('.swiper-button-next'),
+                        prevEl: slider.querySelector('.swiper-button-prev'),
+                    },
+                });
+            });
+        });
+
+            // --- AJAX Product Filtering Logic ---
+
+            const defaultSlidersContainer = document.getElementById('default-sliders-container');
+            const filteredProductsContainer = document.getElementById('filtered-products-container');
+            const searchInput = document.getElementById('search-input');
+            const searchButton = document.getElementById('search-button');
+
+            let currentCategoryId = null;
+            let currentSearchQuery = '';
+            let currentSortOrder = 'newest';
+            let currentMinPrice = null;
+            let currentMaxPrice = null;
+
+            function loadFilteredProducts(page = 1) {
+                // Show a loading spinner
+                filteredProductsContainer.innerHTML = `<div class="text-center p-5"><div class="spinner-border text-primary" role="status"><span class="visually-hidden">Loading...</span></div></div>`;
+
+                const url = new URL('/Home/FilterProducts', window.location.origin);
+                if (currentCategoryId) {
+                    url.searchParams.append('categoryId', currentCategoryId);
+                }
+                if (currentSearchQuery) {
+                    url.searchParams.append('searchQuery', currentSearchQuery);
+                }
+                if (currentSortOrder) {
+                    url.searchParams.append('sortOrder', currentSortOrder);
+                }
+                if (currentMinPrice !== null) {
+                    url.searchParams.append('minPrice', currentMinPrice);
+                }
+                if (currentMaxPrice !== null) {
+                    url.searchParams.append('maxPrice', currentMaxPrice);
+                }
+                url.searchParams.append('page', page);
+
+                fetch(url)
+                    .then(response => response.text())
+                    .then(html => {
+                        defaultSlidersContainer.style.display = 'none';
+                        filteredProductsContainer.style.display = 'block';
+                        filteredProductsContainer.innerHTML = html;
+                        // Re-attach event listeners for pagination and add-to-cart buttons inside the new content
+                        attachDynamicEventListeners();
+                    })
+                    .catch(error => {
+                        console.error('Error loading filtered products:', error);
+                        filteredProductsContainer.innerHTML = '<div class="alert alert-danger">Không thể tải sản phẩm. Vui lòng thử lại sau.</div>';
+                    });
+            }
+
+            function attachDynamicEventListeners() {
+                // Pagination links
+                const paginationLinks = filteredProductsContainer.querySelectorAll('.page-link');
+                paginationLinks.forEach(link => {
+                    link.addEventListener('click', function (e) {
+                        e.preventDefault();
+                        const page = this.dataset.page;
+                        if (page) {
+                            loadFilteredProducts(parseInt(page));
+                        }
+                    });
+                });
+
+                // Add to cart forms (since they are also loaded dynamically)
+                const addToCartForms = filteredProductsContainer.querySelectorAll('.add-to-cart-form');
+                addToCartForms.forEach(form => {
+                    form.addEventListener('submit', window.handleAddToCart);
+                });
+            }
+
+            // Event listener for category filter buttons
+            document.querySelectorAll('.category-filter-btn').forEach(button => {
+                button.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    currentCategoryId = this.getAttribute('data-category-id');
+                    currentSearchQuery = ''; // Reset search query
+                    searchInput.value = '';
+                    document.querySelectorAll('.category-filter-btn').forEach(btn => btn.classList.remove('active'));
+                    this.classList.add('active');
+                    loadFilteredProducts(1);
+                });
+            });
+
+            // Event listener for search button
+            searchButton.addEventListener('click', function () {
+                currentSearchQuery = searchInput.value.trim();
+                currentCategoryId = null; // Reset category
+                document.querySelectorAll('.category-filter-btn').forEach(btn => btn.classList.remove('active'));
+                loadFilteredProducts(1);
+            });
+
+            // Event listener for Enter key in search input
+            searchInput.addEventListener('keypress', function (e) {
+                if (e.key === 'Enter') {
+                    e.preventDefault(); // Prevent form submission
+                    searchButton.click();
+                }
+            });
+
+            // Event listener for sort dropdown
+            const sortSelect = document.getElementById('sort-select');
+            sortSelect.addEventListener('change', function () {
+                currentSortOrder = this.value;
+                loadFilteredProducts(1);
+            });
+
+            // Event listener for price filter
+            const applyPriceFilterBtn = document.getElementById('apply-price-filter');
+            const minPriceInput = document.getElementById('min-price');
+            const maxPriceInput = document.getElementById('max-price');
+            
+            applyPriceFilterBtn.addEventListener('click', function () {
+                const minPrice = minPriceInput.value.trim();
+                const maxPrice = maxPriceInput.value.trim();
+                
+                currentMinPrice = minPrice ? parseFloat(minPrice) : null;
+                currentMaxPrice = maxPrice ? parseFloat(maxPrice) : null;
+                
+                loadFilteredProducts(1);
+            });
+
+            // Event listener for clear filters
+            const clearFiltersBtn = document.getElementById('clear-filters');
+            clearFiltersBtn.addEventListener('click', function () {
+                // Reset all filter states
+                currentCategoryId = null;
+                currentSearchQuery = '';
+                currentSortOrder = 'newest';
+                currentMinPrice = null;
+                currentMaxPrice = null;
+                
+                // Reset UI elements
+                searchInput.value = '';
+                sortSelect.value = 'newest';
+                minPriceInput.value = '';
+                maxPriceInput.value = '';
+                document.querySelectorAll('.category-filter-btn').forEach(btn => btn.classList.remove('active'));
+                
+                // Show default sliders and hide filtered results
+                defaultSlidersContainer.style.display = 'block';
+                filteredProductsContainer.style.display = 'none';
+                filteredProductsContainer.innerHTML = '';
+            });
+    </script>
+}

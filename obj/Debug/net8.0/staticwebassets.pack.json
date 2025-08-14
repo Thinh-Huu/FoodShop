@@ -1,0 +1,457 @@
+{
+  "Files": [
+    {
+      "Id": "/Users/tranhuuthinh/Desktop/FoodShop/obj/Debug/net8.0/scopedcss/projectbundle/FoodShop.bundle.scp.css",
+      "PackagePath": "staticwebassets/FoodShop.bundle.scp.css"
+    },
+    {
+      "Id": "/Users/tranhuuthinh/Desktop/FoodShop/wwwroot/css/custom.css",
+      "PackagePath": "staticwebassets/css/custom.css"
+    },
+    {
+      "Id": "/Users/tranhuuthinh/Desktop/FoodShop/wwwroot/css/site.css",
+      "PackagePath": "staticwebassets/css/site.css"
+    },
+    {
+      "Id": "/Users/tranhuuthinh/Desktop/FoodShop/wwwroot/favicon.ico",
+      "PackagePath": "staticwebassets/favicon.ico"
+    },
+    {
+      "Id": "/Users/tranhuuthinh/Desktop/FoodShop/wwwroot/images/banners/banner1.webp",
+      "PackagePath": "staticwebassets/images/banners/banner1.webp"
+    },
+    {
+      "Id": "/Users/tranhuuthinh/Desktop/FoodShop/wwwroot/images/banners/banner2.jpg",
+      "PackagePath": "staticwebassets/images/banners/banner2.jpg"
+    },
+    {
+      "Id": "/Users/tranhuuthinh/Desktop/FoodShop/wwwroot/images/banners/banner3.png",
+      "PackagePath": "staticwebassets/images/banners/banner3.png"
+    },
+    {
+      "Id": "/Users/tranhuuthinh/Desktop/FoodShop/wwwroot/images/products/0562f05b-2786-4268-ac99-e43f4eb03e7e_kemvani.jpeg",
+      "PackagePath": "staticwebassets/images/products/0562f05b-2786-4268-ac99-e43f4eb03e7e_kemvani.jpeg"
+    },
+    {
+      "Id": "/Users/tranhuuthinh/Desktop/FoodShop/wwwroot/images/products/05b0d686-6245-49e4-8f9f-b19911352595_dua.jpeg",
+      "PackagePath": "staticwebassets/images/products/05b0d686-6245-49e4-8f9f-b19911352595_dua.jpeg"
+    },
+    {
+      "Id": "/Users/tranhuuthinh/Desktop/FoodShop/wwwroot/images/products/14a5b1e3-1780-44a7-8385-5f5dd3e20380_pizza.jpeg",
+      "PackagePath": "staticwebassets/images/products/14a5b1e3-1780-44a7-8385-5f5dd3e20380_pizza.jpeg"
+    },
+    {
+      "Id": "/Users/tranhuuthinh/Desktop/FoodShop/wwwroot/images/products/16c03b5e-b06a-48fa-aab3-d637d142943e_cosy.jpeg",
+      "PackagePath": "staticwebassets/images/products/16c03b5e-b06a-48fa-aab3-d637d142943e_cosy.jpeg"
+    },
+    {
+      "Id": "/Users/tranhuuthinh/Desktop/FoodShop/wwwroot/images/products/1f299584-09ca-4006-af0d-ef62d76b204c_mozzarela.jpg",
+      "PackagePath": "staticwebassets/images/products/1f299584-09ca-4006-af0d-ef62d76b204c_mozzarela.jpg"
+    },
+    {
+      "Id": "/Users/tranhuuthinh/Desktop/FoodShop/wwwroot/images/products/253cf5e4-a208-4959-90d0-0939521cea04_vina.jpeg",
+      "PackagePath": "staticwebassets/images/products/253cf5e4-a208-4959-90d0-0939521cea04_vina.jpeg"
+    },
+    {
+      "Id": "/Users/tranhuuthinh/Desktop/FoodShop/wwwroot/images/products/25b5173b-05c7-49bb-8767-57af5a27015b_tradao.jpeg",
+      "PackagePath": "staticwebassets/images/products/25b5173b-05c7-49bb-8767-57af5a27015b_tradao.jpeg"
+    },
+    {
+      "Id": "/Users/tranhuuthinh/Desktop/FoodShop/wwwroot/images/products/275889c4-c7cd-4577-9d77-00d70cc12aed_dimsu.jpeg",
+      "PackagePath": "staticwebassets/images/products/275889c4-c7cd-4577-9d77-00d70cc12aed_dimsu.jpeg"
+    },
+    {
+      "Id": "/Users/tranhuuthinh/Desktop/FoodShop/wwwroot/images/products/3a8a1930-8326-4ce9-b6ac-ad0627b889f5_sting.jpeg",
+      "PackagePath": "staticwebassets/images/products/3a8a1930-8326-4ce9-b6ac-ad0627b889f5_sting.jpeg"
+    },
+    {
+      "Id": "/Users/tranhuuthinh/Desktop/FoodShop/wwwroot/images/products/3c98daff-d4be-4aa5-a6cc-42a0ea093b9e_hatoccho.jpeg",
+      "PackagePath": "staticwebassets/images/products/3c98daff-d4be-4aa5-a6cc-42a0ea093b9e_hatoccho.jpeg"
+    },
+    {
+      "Id": "/Users/tranhuuthinh/Desktop/FoodShop/wwwroot/images/products/47ea13ef-1637-47dc-a92d-3532e67d6a2e_phomai.jpeg",
+      "PackagePath": "staticwebassets/images/products/47ea13ef-1637-47dc-a92d-3532e67d6a2e_phomai.jpeg"
+    },
+    {
+      "Id": "/Users/tranhuuthinh/Desktop/FoodShop/wwwroot/images/products/4802bebf-01a4-42b1-aa4e-237ac77f6cf7_redbull.jpeg",
+      "PackagePath": "staticwebassets/images/products/4802bebf-01a4-42b1-aa4e-237ac77f6cf7_redbull.jpeg"
+    },
+    {
+      "Id": "/Users/tranhuuthinh/Desktop/FoodShop/wwwroot/images/products/535cf2c0-53af-4616-842c-88d86b6fcf72_richeese.jpeg",
+      "PackagePath": "staticwebassets/images/products/535cf2c0-53af-4616-842c-88d86b6fcf72_richeese.jpeg"
+    },
+    {
+      "Id": "/Users/tranhuuthinh/Desktop/FoodShop/wwwroot/images/products/577a7d96-e95b-407e-892c-91d3f8e0b690_cocacola.webp",
+      "PackagePath": "staticwebassets/images/products/577a7d96-e95b-407e-892c-91d3f8e0b690_cocacola.webp"
+    },
+    {
+      "Id": "/Users/tranhuuthinh/Desktop/FoodShop/wwwroot/images/products/5e5db263-92d2-44fc-b5ef-c5807ec87a61_hathuongduong.jpeg",
+      "PackagePath": "staticwebassets/images/products/5e5db263-92d2-44fc-b5ef-c5807ec87a61_hathuongduong.jpeg"
+    },
+    {
+      "Id": "/Users/tranhuuthinh/Desktop/FoodShop/wwwroot/images/products/6071d0d0-7ea3-47de-997c-90222881bccb_lipton.jpeg",
+      "PackagePath": "staticwebassets/images/products/6071d0d0-7ea3-47de-997c-90222881bccb_lipton.jpeg"
+    },
+    {
+      "Id": "/Users/tranhuuthinh/Desktop/FoodShop/wwwroot/images/products/6756c0d8-0c21-4e73-9c42-28d03a2a2bbb_tropicana.jpeg",
+      "PackagePath": "staticwebassets/images/products/6756c0d8-0c21-4e73-9c42-28d03a2a2bbb_tropicana.jpeg"
+    },
+    {
+      "Id": "/Users/tranhuuthinh/Desktop/FoodShop/wwwroot/images/products/6e784e2e-3162-4c48-8413-e6bf159e4456_muckho.jpeg",
+      "PackagePath": "staticwebassets/images/products/6e784e2e-3162-4c48-8413-e6bf159e4456_muckho.jpeg"
+    },
+    {
+      "Id": "/Users/tranhuuthinh/Desktop/FoodShop/wwwroot/images/products/73de0dae-97dc-41cd-b515-3d9e111e0a51_nhokho.jpeg",
+      "PackagePath": "staticwebassets/images/products/73de0dae-97dc-41cd-b515-3d9e111e0a51_nhokho.jpeg"
+    },
+    {
+      "Id": "/Users/tranhuuthinh/Desktop/FoodShop/wwwroot/images/products/86711bb2-eb58-4d1d-becb-a561498868a7_keodeo.jpeg",
+      "PackagePath": "staticwebassets/images/products/86711bb2-eb58-4d1d-becb-a561498868a7_keodeo.jpeg"
+    },
+    {
+      "Id": "/Users/tranhuuthinh/Desktop/FoodShop/wwwroot/images/products/93d2250a-f944-43c2-ac33-2e4f485298d6_banhbao.jpeg",
+      "PackagePath": "staticwebassets/images/products/93d2250a-f944-43c2-ac33-2e4f485298d6_banhbao.jpeg"
+    },
+    {
+      "Id": "/Users/tranhuuthinh/Desktop/FoodShop/wwwroot/images/products/95fb58b0-9bf3-43b3-bdcf-ce4e93b7c317_Ảnh màn hình 2025-08-13 lúc 12.47.29.png",
+      "PackagePath": "staticwebassets/images/products/95fb58b0-9bf3-43b3-bdcf-ce4e93b7c317_Ảnh màn hình 2025-08-13 lúc 12.47.29.png"
+    },
+    {
+      "Id": "/Users/tranhuuthinh/Desktop/FoodShop/wwwroot/images/products/b3d8ec42-b9c5-40c2-bbb2-ace4feb86911_bolat.jpeg",
+      "PackagePath": "staticwebassets/images/products/b3d8ec42-b9c5-40c2-bbb2-ace4feb86911_bolat.jpeg"
+    },
+    {
+      "Id": "/Users/tranhuuthinh/Desktop/FoodShop/wwwroot/images/products/c0bd2e41-14fd-4d3d-9901-0d45afb44c74_snicker.jpeg",
+      "PackagePath": "staticwebassets/images/products/c0bd2e41-14fd-4d3d-9901-0d45afb44c74_snicker.jpeg"
+    },
+    {
+      "Id": "/Users/tranhuuthinh/Desktop/FoodShop/wwwroot/images/products/c1e77da0-1068-4084-8976-fb2ee08f2751_lotte.jpeg",
+      "PackagePath": "staticwebassets/images/products/c1e77da0-1068-4084-8976-fb2ee08f2751_lotte.jpeg"
+    },
+    {
+      "Id": "/Users/tranhuuthinh/Desktop/FoodShop/wwwroot/images/products/c4ce8909-8d2e-40d5-8bf8-8f889948e19f_keobacha.jpeg",
+      "PackagePath": "staticwebassets/images/products/c4ce8909-8d2e-40d5-8bf8-8f889948e19f_keobacha.jpeg"
+    },
+    {
+      "Id": "/Users/tranhuuthinh/Desktop/FoodShop/wwwroot/images/products/c99adb08-5e8b-4987-aa5c-4db62e9af544_orio.jpeg",
+      "PackagePath": "staticwebassets/images/products/c99adb08-5e8b-4987-aa5c-4db62e9af544_orio.jpeg"
+    },
+    {
+      "Id": "/Users/tranhuuthinh/Desktop/FoodShop/wwwroot/images/products/cbf89ea4-4280-42c3-86f5-13f6ca5a7eb7_hatmaca.jpeg",
+      "PackagePath": "staticwebassets/images/products/cbf89ea4-4280-42c3-86f5-13f6ca5a7eb7_hatmaca.jpeg"
+    },
+    {
+      "Id": "/Users/tranhuuthinh/Desktop/FoodShop/wwwroot/images/products/d3f8aefa-8db0-4e08-80be-08fd79570e5d_sanwid.jpeg",
+      "PackagePath": "staticwebassets/images/products/d3f8aefa-8db0-4e08-80be-08fd79570e5d_sanwid.jpeg"
+    },
+    {
+      "Id": "/Users/tranhuuthinh/Desktop/FoodShop/wwwroot/images/products/d84daa32-053c-4a5b-b2a0-b32873571372_ongtho.jpeg",
+      "PackagePath": "staticwebassets/images/products/d84daa32-053c-4a5b-b2a0-b32873571372_ongtho.jpeg"
+    },
+    {
+      "Id": "/Users/tranhuuthinh/Desktop/FoodShop/wwwroot/images/products/dadf611c-385b-4d9e-92b5-cab46a0859dc_hanhnhan.jpeg",
+      "PackagePath": "staticwebassets/images/products/dadf611c-385b-4d9e-92b5-cab46a0859dc_hanhnhan.jpeg"
+    },
+    {
+      "Id": "/Users/tranhuuthinh/Desktop/FoodShop/wwwroot/images/products/db818a95-5378-4824-9f87-094f2703c82e_hatdieu.jpeg",
+      "PackagePath": "staticwebassets/images/products/db818a95-5378-4824-9f87-094f2703c82e_hatdieu.jpeg"
+    },
+    {
+      "Id": "/Users/tranhuuthinh/Desktop/FoodShop/wwwroot/images/products/dffb4d62-27e6-4400-98a6-e0c5ef9ae9b1_kitkat.jpeg",
+      "PackagePath": "staticwebassets/images/products/dffb4d62-27e6-4400-98a6-e0c5ef9ae9b1_kitkat.jpeg"
+    },
+    {
+      "Id": "/Users/tranhuuthinh/Desktop/FoodShop/wwwroot/images/products/e55c5b98-f4da-4bc0-afc9-016f07b6e283_0do.jpeg",
+      "PackagePath": "staticwebassets/images/products/e55c5b98-f4da-4bc0-afc9-016f07b6e283_0do.jpeg"
+    },
+    {
+      "Id": "/Users/tranhuuthinh/Desktop/FoodShop/wwwroot/images/products/eb947ad0-2f7f-4fab-9798-4de9a2ff5d8a_khobo.jpeg",
+      "PackagePath": "staticwebassets/images/products/eb947ad0-2f7f-4fab-9798-4de9a2ff5d8a_khobo.jpeg"
+    },
+    {
+      "Id": "/Users/tranhuuthinh/Desktop/FoodShop/wwwroot/images/products/efeb1cfa-7488-4eeb-b091-346e76e6624a_chanh.jpeg",
+      "PackagePath": "staticwebassets/images/products/efeb1cfa-7488-4eeb-b091-346e76e6624a_chanh.jpeg"
+    },
+    {
+      "Id": "/Users/tranhuuthinh/Desktop/FoodShop/wwwroot/images/products/f3a87fc4-107e-40ee-8a0c-09bc6640187f_pepsi.jpeg",
+      "PackagePath": "staticwebassets/images/products/f3a87fc4-107e-40ee-8a0c-09bc6640187f_pepsi.jpeg"
+    },
+    {
+      "Id": "/Users/tranhuuthinh/Desktop/FoodShop/wwwroot/images/products/f5326fdb-c048-4eee-a83a-bb1fe73520ba_cafeda.jpeg",
+      "PackagePath": "staticwebassets/images/products/f5326fdb-c048-4eee-a83a-bb1fe73520ba_cafeda.jpeg"
+    },
+    {
+      "Id": "/Users/tranhuuthinh/Desktop/FoodShop/wwwroot/images/products/f864cfb7-6192-4418-9ae8-8bce3bbe7cb8_THtrue.jpeg",
+      "PackagePath": "staticwebassets/images/products/f864cfb7-6192-4418-9ae8-8bce3bbe7cb8_THtrue.jpeg"
+    },
+    {
+      "Id": "/Users/tranhuuthinh/Desktop/FoodShop/wwwroot/images/products/fca7b7ff-d164-4c0f-a554-d6507b36b977_kem.jpeg",
+      "PackagePath": "staticwebassets/images/products/fca7b7ff-d164-4c0f-a554-d6507b36b977_kem.jpeg"
+    },
+    {
+      "Id": "/Users/tranhuuthinh/Desktop/FoodShop/wwwroot/images/products/fd941795-d9b1-4347-8ba3-f2c724267a77_lavie.jpeg",
+      "PackagePath": "staticwebassets/images/products/fd941795-d9b1-4347-8ba3-f2c724267a77_lavie.jpeg"
+    },
+    {
+      "Id": "/Users/tranhuuthinh/Desktop/FoodShop/wwwroot/images/products/ff6f0165-339c-4e0a-acae-17184addc832_chocopai.jpeg",
+      "PackagePath": "staticwebassets/images/products/ff6f0165-339c-4e0a-acae-17184addc832_chocopai.jpeg"
+    },
+    {
+      "Id": "/Users/tranhuuthinh/Desktop/FoodShop/wwwroot/js/admin.js",
+      "PackagePath": "staticwebassets/js/admin.js"
+    },
+    {
+      "Id": "/Users/tranhuuthinh/Desktop/FoodShop/wwwroot/js/product-filter.js",
+      "PackagePath": "staticwebassets/js/product-filter.js"
+    },
+    {
+      "Id": "/Users/tranhuuthinh/Desktop/FoodShop/wwwroot/js/site.js",
+      "PackagePath": "staticwebassets/js/site.js"
+    },
+    {
+      "Id": "/Users/tranhuuthinh/Desktop/FoodShop/wwwroot/lib/bootstrap/LICENSE",
+      "PackagePath": "staticwebassets/lib/bootstrap"
+    },
+    {
+      "Id": "/Users/tranhuuthinh/Desktop/FoodShop/wwwroot/lib/bootstrap/dist/css/bootstrap-grid.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-grid.css"
+    },
+    {
+      "Id": "/Users/tranhuuthinh/Desktop/FoodShop/wwwroot/lib/bootstrap/dist/css/bootstrap-grid.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-grid.css.map"
+    },
+    {
+      "Id": "/Users/tranhuuthinh/Desktop/FoodShop/wwwroot/lib/bootstrap/dist/css/bootstrap-grid.min.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-grid.min.css"
+    },
+    {
+      "Id": "/Users/tranhuuthinh/Desktop/FoodShop/wwwroot/lib/bootstrap/dist/css/bootstrap-grid.min.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-grid.min.css.map"
+    },
+    {
+      "Id": "/Users/tranhuuthinh/Desktop/FoodShop/wwwroot/lib/bootstrap/dist/css/bootstrap-grid.rtl.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-grid.rtl.css"
+    },
+    {
+      "Id": "/Users/tranhuuthinh/Desktop/FoodShop/wwwroot/lib/bootstrap/dist/css/bootstrap-grid.rtl.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-grid.rtl.css.map"
+    },
+    {
+      "Id": "/Users/tranhuuthinh/Desktop/FoodShop/wwwroot/lib/bootstrap/dist/css/bootstrap-grid.rtl.min.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-grid.rtl.min.css"
+    },
+    {
+      "Id": "/Users/tranhuuthinh/Desktop/FoodShop/wwwroot/lib/bootstrap/dist/css/bootstrap-grid.rtl.min.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-grid.rtl.min.css.map"
+    },
+    {
+      "Id": "/Users/tranhuuthinh/Desktop/FoodShop/wwwroot/lib/bootstrap/dist/css/bootstrap-reboot.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-reboot.css"
+    },
+    {
+      "Id": "/Users/tranhuuthinh/Desktop/FoodShop/wwwroot/lib/bootstrap/dist/css/bootstrap-reboot.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-reboot.css.map"
+    },
+    {
+      "Id": "/Users/tranhuuthinh/Desktop/FoodShop/wwwroot/lib/bootstrap/dist/css/bootstrap-reboot.min.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-reboot.min.css"
+    },
+    {
+      "Id": "/Users/tranhuuthinh/Desktop/FoodShop/wwwroot/lib/bootstrap/dist/css/bootstrap-reboot.min.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-reboot.min.css.map"
+    },
+    {
+      "Id": "/Users/tranhuuthinh/Desktop/FoodShop/wwwroot/lib/bootstrap/dist/css/bootstrap-reboot.rtl.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-reboot.rtl.css"
+    },
+    {
+      "Id": "/Users/tranhuuthinh/Desktop/FoodShop/wwwroot/lib/bootstrap/dist/css/bootstrap-reboot.rtl.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-reboot.rtl.css.map"
+    },
+    {
+      "Id": "/Users/tranhuuthinh/Desktop/FoodShop/wwwroot/lib/bootstrap/dist/css/bootstrap-reboot.rtl.min.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-reboot.rtl.min.css"
+    },
+    {
+      "Id": "/Users/tranhuuthinh/Desktop/FoodShop/wwwroot/lib/bootstrap/dist/css/bootstrap-reboot.rtl.min.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-reboot.rtl.min.css.map"
+    },
+    {
+      "Id": "/Users/tranhuuthinh/Desktop/FoodShop/wwwroot/lib/bootstrap/dist/css/bootstrap-utilities.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-utilities.css"
+    },
+    {
+      "Id": "/Users/tranhuuthinh/Desktop/FoodShop/wwwroot/lib/bootstrap/dist/css/bootstrap-utilities.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-utilities.css.map"
+    },
+    {
+      "Id": "/Users/tranhuuthinh/Desktop/FoodShop/wwwroot/lib/bootstrap/dist/css/bootstrap-utilities.min.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-utilities.min.css"
+    },
+    {
+      "Id": "/Users/tranhuuthinh/Desktop/FoodShop/wwwroot/lib/bootstrap/dist/css/bootstrap-utilities.min.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-utilities.min.css.map"
+    },
+    {
+      "Id": "/Users/tranhuuthinh/Desktop/FoodShop/wwwroot/lib/bootstrap/dist/css/bootstrap-utilities.rtl.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-utilities.rtl.css"
+    },
+    {
+      "Id": "/Users/tranhuuthinh/Desktop/FoodShop/wwwroot/lib/bootstrap/dist/css/bootstrap-utilities.rtl.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-utilities.rtl.css.map"
+    },
+    {
+      "Id": "/Users/tranhuuthinh/Desktop/FoodShop/wwwroot/lib/bootstrap/dist/css/bootstrap-utilities.rtl.min.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-utilities.rtl.min.css"
+    },
+    {
+      "Id": "/Users/tranhuuthinh/Desktop/FoodShop/wwwroot/lib/bootstrap/dist/css/bootstrap-utilities.rtl.min.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-utilities.rtl.min.css.map"
+    },
+    {
+      "Id": "/Users/tranhuuthinh/Desktop/FoodShop/wwwroot/lib/bootstrap/dist/css/bootstrap.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap.css"
+    },
+    {
+      "Id": "/Users/tranhuuthinh/Desktop/FoodShop/wwwroot/lib/bootstrap/dist/css/bootstrap.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap.css.map"
+    },
+    {
+      "Id": "/Users/tranhuuthinh/Desktop/FoodShop/wwwroot/lib/bootstrap/dist/css/bootstrap.min.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap.min.css"
+    },
+    {
+      "Id": "/Users/tranhuuthinh/Desktop/FoodShop/wwwroot/lib/bootstrap/dist/css/bootstrap.min.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap.min.css.map"
+    },
+    {
+      "Id": "/Users/tranhuuthinh/Desktop/FoodShop/wwwroot/lib/bootstrap/dist/css/bootstrap.rtl.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap.rtl.css"
+    },
+    {
+      "Id": "/Users/tranhuuthinh/Desktop/FoodShop/wwwroot/lib/bootstrap/dist/css/bootstrap.rtl.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap.rtl.css.map"
+    },
+    {
+      "Id": "/Users/tranhuuthinh/Desktop/FoodShop/wwwroot/lib/bootstrap/dist/css/bootstrap.rtl.min.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap.rtl.min.css"
+    },
+    {
+      "Id": "/Users/tranhuuthinh/Desktop/FoodShop/wwwroot/lib/bootstrap/dist/css/bootstrap.rtl.min.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap.rtl.min.css.map"
+    },
+    {
+      "Id": "/Users/tranhuuthinh/Desktop/FoodShop/wwwroot/lib/bootstrap/dist/js/bootstrap.bundle.js",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/js/bootstrap.bundle.js"
+    },
+    {
+      "Id": "/Users/tranhuuthinh/Desktop/FoodShop/wwwroot/lib/bootstrap/dist/js/bootstrap.bundle.js.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/js/bootstrap.bundle.js.map"
+    },
+    {
+      "Id": "/Users/tranhuuthinh/Desktop/FoodShop/wwwroot/lib/bootstrap/dist/js/bootstrap.bundle.min.js",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/js/bootstrap.bundle.min.js"
+    },
+    {
+      "Id": "/Users/tranhuuthinh/Desktop/FoodShop/wwwroot/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map"
+    },
+    {
+      "Id": "/Users/tranhuuthinh/Desktop/FoodShop/wwwroot/lib/bootstrap/dist/js/bootstrap.esm.js",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/js/bootstrap.esm.js"
+    },
+    {
+      "Id": "/Users/tranhuuthinh/Desktop/FoodShop/wwwroot/lib/bootstrap/dist/js/bootstrap.esm.js.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/js/bootstrap.esm.js.map"
+    },
+    {
+      "Id": "/Users/tranhuuthinh/Desktop/FoodShop/wwwroot/lib/bootstrap/dist/js/bootstrap.esm.min.js",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/js/bootstrap.esm.min.js"
+    },
+    {
+      "Id": "/Users/tranhuuthinh/Desktop/FoodShop/wwwroot/lib/bootstrap/dist/js/bootstrap.esm.min.js.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/js/bootstrap.esm.min.js.map"
+    },
+    {
+      "Id": "/Users/tranhuuthinh/Desktop/FoodShop/wwwroot/lib/bootstrap/dist/js/bootstrap.js",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/js/bootstrap.js"
+    },
+    {
+      "Id": "/Users/tranhuuthinh/Desktop/FoodShop/wwwroot/lib/bootstrap/dist/js/bootstrap.js.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/js/bootstrap.js.map"
+    },
+    {
+      "Id": "/Users/tranhuuthinh/Desktop/FoodShop/wwwroot/lib/bootstrap/dist/js/bootstrap.min.js",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/js/bootstrap.min.js"
+    },
+    {
+      "Id": "/Users/tranhuuthinh/Desktop/FoodShop/wwwroot/lib/bootstrap/dist/js/bootstrap.min.js.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/js/bootstrap.min.js.map"
+    },
+    {
+      "Id": "/Users/tranhuuthinh/Desktop/FoodShop/wwwroot/lib/jquery-validation-unobtrusive/LICENSE.txt",
+      "PackagePath": "staticwebassets/lib/jquery-validation-unobtrusive/LICENSE.txt"
+    },
+    {
+      "Id": "/Users/tranhuuthinh/Desktop/FoodShop/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.js",
+      "PackagePath": "staticwebassets/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.js"
+    },
+    {
+      "Id": "/Users/tranhuuthinh/Desktop/FoodShop/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js",
+      "PackagePath": "staticwebassets/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js"
+    },
+    {
+      "Id": "/Users/tranhuuthinh/Desktop/FoodShop/wwwroot/lib/jquery-validation/LICENSE.md",
+      "PackagePath": "staticwebassets/lib/jquery-validation/LICENSE.md"
+    },
+    {
+      "Id": "/Users/tranhuuthinh/Desktop/FoodShop/wwwroot/lib/jquery-validation/dist/additional-methods.js",
+      "PackagePath": "staticwebassets/lib/jquery-validation/dist/additional-methods.js"
+    },
+    {
+      "Id": "/Users/tranhuuthinh/Desktop/FoodShop/wwwroot/lib/jquery-validation/dist/additional-methods.min.js",
+      "PackagePath": "staticwebassets/lib/jquery-validation/dist/additional-methods.min.js"
+    },
+    {
+      "Id": "/Users/tranhuuthinh/Desktop/FoodShop/wwwroot/lib/jquery-validation/dist/jquery.validate.js",
+      "PackagePath": "staticwebassets/lib/jquery-validation/dist/jquery.validate.js"
+    },
+    {
+      "Id": "/Users/tranhuuthinh/Desktop/FoodShop/wwwroot/lib/jquery-validation/dist/jquery.validate.min.js",
+      "PackagePath": "staticwebassets/lib/jquery-validation/dist/jquery.validate.min.js"
+    },
+    {
+      "Id": "/Users/tranhuuthinh/Desktop/FoodShop/wwwroot/lib/jquery/LICENSE.txt",
+      "PackagePath": "staticwebassets/lib/jquery/LICENSE.txt"
+    },
+    {
+      "Id": "/Users/tranhuuthinh/Desktop/FoodShop/wwwroot/lib/jquery/dist/jquery.js",
+      "PackagePath": "staticwebassets/lib/jquery/dist/jquery.js"
+    },
+    {
+      "Id": "/Users/tranhuuthinh/Desktop/FoodShop/wwwroot/lib/jquery/dist/jquery.min.js",
+      "PackagePath": "staticwebassets/lib/jquery/dist/jquery.min.js"
+    },
+    {
+      "Id": "/Users/tranhuuthinh/Desktop/FoodShop/wwwroot/lib/jquery/dist/jquery.min.map",
+      "PackagePath": "staticwebassets/lib/jquery/dist/jquery.min.map"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.FoodShop.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.build.FoodShop.props",
+      "PackagePath": "build\\FoodShop.props"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.buildMultiTargeting.FoodShop.props",
+      "PackagePath": "buildMultiTargeting\\FoodShop.props"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.buildTransitive.FoodShop.props",
+      "PackagePath": "buildTransitive\\FoodShop.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

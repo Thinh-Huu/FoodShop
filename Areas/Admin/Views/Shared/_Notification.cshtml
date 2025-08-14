@@ -1,0 +1,16 @@
+@if (TempData["Success"] != null)
+{
+    <script type="text/javascript">
+        toastr.options.timeOut = 10000; // 10s
+        toastr.options.closeButton = true;
+        toastr.success('@Html.Raw(TempData["Success"])');
+    </script>
+}
+@if (TempData["Error"] != null)
+{
+    <script type="text/javascript">
+        toastr.options.timeOut = 10000; // 10s
+        toastr.options.closeButton = true;
+        toastr.error('@Html.Raw(TempData["Error"])');
+    </script>
+}

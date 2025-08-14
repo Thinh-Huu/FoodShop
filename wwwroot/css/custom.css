@@ -1,0 +1,366 @@
+/* Custom CSS for ModernShop - Let's make it beautiful! */
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #f8f9fa; /* Light gray background for the whole page */
+}
+
+/* Hero Section Styling */
+.hero-section {
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('https://images.unsplash.com/photo-1542838132-92c53300491e?q=80&w=1974&auto=format&fit=crop');
+    background-size: cover;
+    background-position: center;
+    padding: 120px 0;
+    position: relative;
+    color: #ffffff;
+}
+
+.hero-section h1 {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.hero-section .lead {
+    font-size: 1.25rem;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+}
+
+.hero-section .btn-primary {
+    background-color: #ff6f61;
+    border-color: #ff6f61;
+    padding: 12px 30px;
+    font-weight: 500;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.hero-section .btn-primary:hover {
+    background-color: #e65a50;
+    border-color: #e65a50;
+    transform: translateY(-2px);
+}
+
+/* Product Card Styling */
+.product-card {
+    border: none;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.product-card .product-image-container {
+    position: relative;
+    overflow: hidden;
+}
+
+.product-card .product-image {
+    width: 100%;
+    min-height: 250px;
+    object-fit: cover; /* Ensures the image covers the container without distortion */
+    transition: transform 0.3s ease;
+}
+
+.product-card:hover .product-image {
+    transform: scale(1.05);
+}
+
+.product-card .card-body {
+    padding: 1.5rem;
+}
+
+.product-card .card-title a {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    color: #333;
+}
+
+.product-card .card-title a:hover {
+    color: #ff6f61;
+}
+
+/* Filter Sidebar Styling */
+.filter-card {
+    border-radius: 15px;
+    border: none;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    background-color: #ffffff;
+}
+
+.filter-card .card-header {
+    background-color: #ff6f61;
+    color: white;
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+    border-bottom: none;
+}
+
+.filter-card .card-header h4 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.2rem;
+}
+
+.filter-card .card-body h5 {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    color: #333;
+    margin-bottom: 1rem;
+}
+
+.filter-card .list-group-item {
+    border: none;
+    padding: 0.75rem 1.25rem;
+    transition: background-color 0.2s ease, color 0.2s ease;
+    border-radius: 8px;
+    margin-bottom: 5px;
+}
+
+.filter-card .list-group-item.active {
+    background-color: #ff6f61;
+    color: white;
+    border: none;
+}
+
+.filter-card .list-group-item:not(.active):hover {
+    background-color: #f1f1f1;
+}
+
+.filter-card .form-control {
+    border-radius: 8px;
+}
+
+.filter-card .form-control:focus {
+    border-color: #ff6f61;
+    box-shadow: 0 0 0 0.25rem rgba(255, 111, 97, 0.25);
+}
+
+/* Product Detail Page Styling */
+.product-detail-card {
+    border: none;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+}
+
+.product-detail-image-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #f8f9fa;
+    height: 100%;
+    padding: 2rem;
+}
+
+.product-detail-image-wrapper img {
+    max-width: 100%;
+    max-height: 500px;
+    object-fit: contain;
+    border-radius: 15px;
+}
+
+.product-detail-info {
+    padding: 3rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 100%;
+}
+
+.product-detail-info .card-title {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+.price-tag {
+    background-color: #ff6f61;
+    color: white;
+    padding: 0.75rem 1.5rem;
+    font-size: 2rem;
+    font-weight: 700;
+    border-radius: 10px;
+    display: inline-block;
+    margin-bottom: 2rem;
+}
+
+.btn-add-to-cart {
+    background-color: #ff6f61;
+    border-color: #ff6f61;
+    font-weight: bold;
+    padding: 1rem;
+    transition: all 0.3s ease;
+}
+
+.btn-add-to-cart:hover {
+    background-color: #e65a50;
+    border-color: #e65a50;
+    transform: translateY(-3px);
+    box-shadow: 0 4px 15px rgba(255, 111, 97, 0.4);
+}
+
+/* Cart Page Styling */
+.cart-item-card {
+    border: 1px solid #e9ecef;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.cart-item-card:hover {
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.cart-item-card .quantity-form .form-control {
+    max-width: 80px;
+}
+
+.cart-summary-card {
+    border-radius: 15px;
+    border: none;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    background-color: #f8f9fa;
+    padding: 1.5rem;
+    position: sticky;
+    top: 20px;
+}
+
+.cart-summary-card .btn-primary {
+    background-color: #ff6f61;
+    border-color: #ff6f61;
+    font-weight: bold;
+}
+
+.cart-summary-card .btn-primary:hover {
+    background-color: #e65a50;
+    border-color: #e65a50;
+}
+
+.empty-cart-container {
+    padding: 4rem 2rem;
+    background-color: #f8f9fa;
+    border-radius: 20px;
+}
+
+/* Checkout Page Styling */
+.checkout-page-container .form-control-lg {
+    font-size: 1rem;
+    padding: 0.75rem 1.25rem;
+    border-radius: 10px;
+}
+
+.checkout-page-container .form-label {
+    font-weight: 500;
+    color: #495057;
+}
+
+.checkout-form-card {
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.07);
+    padding: 1.5rem;
+}
+
+.checkout-summary-card {
+    border-radius: 15px;
+    border: none;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.07);
+    background-color: #f8f9fa;
+    padding: 1.5rem;
+    position: sticky;
+    top: 20px;
+}
+
+.checkout-summary-card .list-group-item {
+    background-color: transparent;
+}
+
+.btn-place-order {
+    padding: 0.8rem 1.5rem;
+    font-size: 1.1rem;
+    font-weight: bold;
+    background-color: #28a745; /* A confident green */
+    border-color: #28a745;
+    transition: all 0.3s ease;
+}
+
+.btn-place-order:hover {
+    background-color: #218838;
+    border-color: #1e7e34;
+    transform: translateY(-3px);
+    box-shadow: 0 4px 15px rgba(40, 167, 69, 0.4);
+}
+
+/* Order Confirmation Page Styling */
+.order-confirmation-card {
+    background-color: #fff;
+    border-radius: 20px;
+    padding: 2.5rem;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.order-confirmation-header .success-icon {
+    font-size: 5rem;
+    color: #28a745;
+    line-height: 1;
+    margin-bottom: 1rem;
+}
+
+.order-confirmation-header h1 {
+    font-weight: 700;
+    color: #2c3e50;
+}
+
+.order-details {
+    margin-top: 2rem;
+    padding-top: 2rem;
+    border-top: 1px solid #e9ecef;
+}
+
+.order-details h5 {
+    font-weight: 600;
+    color: #34495e;
+    margin-bottom: 1rem;
+}
+
+.order-confirmation-footer {
+    margin-top: 2.5rem;
+}
+
+.order-confirmation-footer .btn {
+    margin: 0 0.5rem;
+    padding: 0.8rem 2rem;
+    font-weight: bold;
+}
+
+/* =============================================================================
+   SWIPER SLIDER CSS OVERRIDE - CRITICAL FIX
+============================================================================= */
+/* 
+  This block forces Swiper slides to behave correctly, overriding any potential
+  conflicts from Bootstrap or other custom styles. It ensures slides have flexible
+  height and use flexbox for proper alignment of their content.
+*/
+.swiper-slide {
+    height: auto !important; /* Let the content inside determine the slide's height */
+    display: flex !important; /* Ensure slides are treated as flex items */
+    flex-direction: column !important; /* Stack content vertically inside the slide */
+    justify-content: stretch !important; /* Stretch content to fill the slide */
+}
+
+.swiper-slide .product-card {
+    flex-grow: 1; /* Allow the card to grow and fill the slide's space */
+    display: flex;
+    flex-direction: column;
+}
+
+.swiper-slide .product-card .card-body {
+    flex-grow: 1; /* Ensure the card body also grows */
+    display: flex;
+    flex-direction: column;
+}
+
